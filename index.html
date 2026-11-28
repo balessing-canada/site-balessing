@@ -3,8 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Association des Ressortissants Balessing du Canada — Première organisation représentant la communauté Balessing à l'échelle nationale canadienne. Fondée en 2023, officialisée au Québec en 2026.">
-<title>Association des Ressortissants Balessing du Canada</title>
+<meta name="description" content="Association Balessing du Canada (ABC) — Première organisation représentant la communauté Balessing à l'échelle nationale canadienne. Fondée en 2023, constituée au Québec en 2026.">
+<link rel="canonical" href="https://balessingcanada.ca/">
+<meta name="google-site-verification" content="fBehk2h9ByaLtFeBBNGo0BIQ3pp7z4kYnI1tvkp92mw">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:url" content="https://balessingcanada.ca/">
+<meta property="og:title" content="Association Balessing du Canada (ABC)">
+<meta property="og:description" content="La diaspora Balessing réunie d'un océan à l'autre. Rencontre Zoom le dernier dimanche de chaque mois — rejoignez-nous.">
+<title>Association Balessing du Canada (ABC)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -362,6 +369,18 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
 .insight-text{color:var(--cream-dim);font-size:13px;line-height:1.6}
 .insight-text strong{color:var(--gold-light);font-weight:600}
 
+.event-item.is-past{opacity:0.55}
+.event-item.is-past:hover{background:var(--dark2)}
+.badge-past{background:transparent;color:var(--cream-dim);border:1px solid rgba(201,168,76,0.25)}
+.next-meeting{margin-top:8px;color:var(--gold-light);font-weight:500}
+/* Menu : bouton ☰ dès que les onglets ne tiennent plus sur une ligne */
+.nav-links a,.nav-name{white-space:nowrap}
+@media (max-width:1340px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--dark2);flex-direction:column;padding:1.2rem 2.5rem;gap:1rem;border-bottom:1px solid var(--gold-dim)}
+  .nav-links.open{display:flex}
+  .nav-mobile-toggle{display:block}
+}
+@media (max-width:900px){.nav-links{padding:1.2rem}}
 </style>
 </head>
 <body>
@@ -448,9 +467,9 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
     <svg class="hero-emblem-large" viewBox="0 0 200 200"><use href="#emblem-arbc"/></svg>
   </div>
   <div class="hero-content">
-    <span class="hero-tag">Fondée en 2023 · Officialisée 2026</span>
+    <span class="hero-tag">Fondée en 2023 · Constituée au Québec en 2026</span>
     <h1>Nos racines,<br><em>notre force</em><br>au Canada</h1>
-    <p class="hero-sub">L'Association des Ressortissants Balessing du Canada rassemble la diaspora Balessing d'un océan à l'autre et célèbre notre héritage de l'arrondissement de Penka-Michel, dans l'Ouest du Cameroun.</p>
+    <p class="hero-sub">L'Association Balessing du Canada (ABC) rassemble la diaspora Balessing d'un océan à l'autre et célèbre notre héritage de l'arrondissement de Penka-Michel, dans l'Ouest du Cameroun.</p>
     <a href="https://forms.gle/PWkM2maS2GVpZcJQ8" class="btn-gold" target="_blank" rel="noopener">Nous rejoindre</a>
     <a href="#majeste" class="btn-outline">Découvrir Balessing</a>
   </div>
@@ -458,7 +477,7 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
 
 <div class="stats-bar">
   <div class="stat-item">
-    <div class="stat-num">48</div>
+    <div class="stat-num">59</div>
     <div class="stat-label">Membres recensés</div>
   </div>
   <div class="stat-item">
@@ -527,7 +546,7 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
   <div class="about-grid">
     <div class="about-text">
       <p>Les Balessing sont un peuple de l'<strong>arrondissement de Penka-Michel</strong>, dans le département de la Menoua, région de l'Ouest du Cameroun, en pays Bamiléké. Notre héritage est riche : arts royaux, sagesse de la chefferie, langue Ngiemboon et le tissu sacré <strong>Ndop</strong>, symbole de dignité et d'appartenance.</p>
-      <p>Fondée en <strong>2023</strong> et officialisée auprès du <strong>gouvernement du Québec en 2026</strong>, l'Association des Ressortissants Balessing du Canada est la première organisation à représenter notre communauté à l'échelle nationale canadienne.</p>
+      <p>Fondée en <strong>2023</strong>, l'<strong>Association Balessing du Canada (ABC)</strong> — anciennement Association des Ressortissants Balessing du Canada — est la première organisation à représenter notre communauté à l'échelle nationale canadienne. Elle est constituée en <strong>organisme sans but lucratif au Québec</strong> depuis le 20 novembre 2026 (NEQ 1182800053).</p>
       <p>Le tout premier bureau a vu le jour le <strong>dimanche 31 mai 2026</strong>, lors d'une assemblée historique au cours de laquelle <strong>Franck Djoumessi</strong> a été élu tout premier président de l'association.</p>
     </div>
     <div>
@@ -539,12 +558,20 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
             <div class="timeline-text">Fondation officieuse de l'association par les premiers Balessing établis au Canada.</div>
           </div>
           <div class="timeline-item">
-            <div class="timeline-date">Mai 2026</div>
-            <div class="timeline-text">Officialisation auprès du gouvernement du Québec.</div>
-          </div>
-          <div class="timeline-item">
             <div class="timeline-date">31 mai 2026</div>
             <div class="timeline-text">Première assemblée générale et constitution du tout premier bureau. Élection de Franck Djoumessi comme président.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">26 juillet 2026</div>
+            <div class="timeline-text">Assemblée générale : adoption du plan d'action du mandat 2026&nbsp;–&nbsp;2028.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">27 septembre 2026</div>
+            <div class="timeline-text">Lecture et amendement des statuts révisés sous le nom Association Balessing du Canada (ABC).</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">20 novembre 2026</div>
+            <div class="timeline-text">Constitution officielle de l'ABC en personne morale sans but lucratif au Québec (lettres patentes, NEQ 1182800053).</div>
           </div>
         </div>
       </div>
@@ -1129,7 +1156,7 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
     </div></div><div class="commission-group"><div class="member-card">
       <div class="member-avatar empty">DI</div>
       <div class="member-name" style="color:#888780;font-style:italic">À pourvoir</div>
-      <div class="member-role"></div>
+      <div class="member-role">Discipline</div>
     </div></div><div class="commission-group"><div class="member-card">
       <div class="member-avatar empty">TR</div>
       <div class="member-name" style="color:#888780;font-style:italic">À pourvoir</div>
@@ -1263,7 +1290,7 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
       <div class="commission-card-plan">
         <div class="commission-num">7</div>
         <div class="commission-title-plan">Gouvernance et Juridique</div>
-        <div class="commission-desc">Rédiger les statuts et règlements internes, formaliser le fonctionnement du bureau, préparer la passation de mandat.</div>
+        <div class="commission-desc">Statuts révisés en assemblée générale (septembre 2026). Reste à finaliser le règlement intérieur, formaliser le fonctionnement du bureau et préparer la passation de mandat.</div>
       </div>
     </div>
 
@@ -1309,6 +1336,7 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
         <ul class="roadmap-list">
           <li class="done">Site web opérationnel</li>
           <li class="done">Rapport statistique recensement</li>
+          <li class="done">Constitution officielle au Québec</li>
           <li>Constitution des commissions</li>
           <li>Fonds par membre défini</li>
           <li>Compte bancaire ouvert</li>
@@ -1652,7 +1680,7 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="2" y="3" width="10" height="8" rx="1"/><circle cx="5" cy="6" r="1.2"/></svg>
               <span>0 photo</span>
             </div>
-            <span class="album-status upcoming">À venir</span>
+            <span class="album-status archive">Historique</span>
           </div>
         </div>
       </div>
@@ -1782,42 +1810,43 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
         <path d="M18 9 V18 L24 22" stroke="#E8CB7A" stroke-width="1.8" stroke-linecap="round"/>
       </svg>
       <div>
-        <div style="color:#fff;font-weight:500;margin-bottom:4px;font-size:15px">Rencontre virtuelle mensuelle</div>
-        Nous nous réunissons par Zoom le dernier dimanche de chaque mois. Tous les membres recensés sont les bienvenus pour échanger, planifier et célébrer ensemble.
+        <div style="color:#fff;font-weight:500;margin-bottom:4px;font-size:15px">Assemblée générale mensuelle</div>
+        Nous nous réunissons par Zoom le dernier dimanche de chaque mois, de 18 h à 20 h (heure de l'Est). Chaque rencontre consacre un temps aux travaux d'une commission. Tous les membres recensés sont les bienvenus.
+        <div class="next-meeting">Prochaine rencontre : <span id="next-meeting-date">dimanche 29 novembre 2026</span> · 18 h – 20 h</div>
       </div>
     </div>
 
     <div class="event-list">
-      <div class="event-item">
+      <div class="event-item" data-date="2026-09-27">
         <div class="event-date">
-          <div class="event-date-num">28</div>
-          <div class="event-date-month">Juin 2026</div>
+          <div class="event-date-num">27</div>
+          <div class="event-date-month">Sept 2026</div>
         </div>
         <div>
-          <div class="event-title">Rencontre mensuelle — Suivi du bureau</div>
-          <div class="event-meta">Zoom · Dimanche · Bilan du premier mois et planification</div>
+          <div class="event-title">Assemblée générale — Statuts révisés</div>
+          <div class="event-meta">Zoom · Dimanche · Lecture et amendement des statuts sous le nom ABC</div>
         </div>
         <a href="https://us06web.zoom.us/j/86122085135?pwd=m9LzB1RQbASd8bnxKzCT1bjWoeMGuT.1" class="event-badge badge-zoom" target="_blank" rel="noopener">Rejoindre</a>
       </div>
-      <div class="event-item">
+      <div class="event-item" data-date="2026-10-25">
         <div class="event-date">
-          <div class="event-date-num">26</div>
-          <div class="event-date-month">Juil 2026</div>
+          <div class="event-date-num">25</div>
+          <div class="event-date-month">Oct 2026</div>
         </div>
         <div>
-          <div class="event-title">Rencontre mensuelle — Juillet 2026</div>
-          <div class="event-meta">Zoom · Dimanche · Recensement et activités estivales</div>
+          <div class="event-title">Assemblée générale mensuelle — Octobre 2026</div>
+          <div class="event-meta">Zoom · Dimanche · 18 h – 20 h · Travaux de commission</div>
         </div>
         <a href="https://us06web.zoom.us/j/86122085135?pwd=m9LzB1RQbASd8bnxKzCT1bjWoeMGuT.1" class="event-badge badge-zoom" target="_blank" rel="noopener">Rejoindre</a>
       </div>
-      <div class="event-item">
+      <div class="event-item" data-date="2026-11-29">
         <div class="event-date">
-          <div class="event-date-num">30</div>
-          <div class="event-date-month">Août 2026</div>
+          <div class="event-date-num">29</div>
+          <div class="event-date-month">Nov 2026</div>
         </div>
         <div>
-          <div class="event-title">Rencontre mensuelle — Août 2026</div>
-          <div class="event-meta">Zoom · Dimanche · Bienvenue aux nouveaux membres</div>
+          <div class="event-title">Assemblée générale mensuelle — Novembre 2026</div>
+          <div class="event-meta">Zoom · Dimanche · 18 h – 20 h · Travaux de commission</div>
         </div>
         <a href="https://us06web.zoom.us/j/86122085135?pwd=m9LzB1RQbASd8bnxKzCT1bjWoeMGuT.1" class="event-badge badge-zoom" target="_blank" rel="noopener">Rejoindre</a>
       </div>
@@ -1830,8 +1859,8 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
   <h2>Balessing d'un océan<br><em>à l'autre</em></h2>
   <div class="divider"></div>
   <div class="canada-grid">
-    <div class="province-card"><div class="province-num">29</div><div class="province-name">Québec</div></div>
-    <div class="province-card"><div class="province-num">14</div><div class="province-name">Ontario</div></div>
+    <div class="province-card"><div class="province-num">39</div><div class="province-name">Québec</div></div>
+    <div class="province-card"><div class="province-num">15</div><div class="province-name">Ontario</div></div>
     <div class="province-card"><div class="province-num">2</div><div class="province-name">Nouveau-Brunswick</div></div>
     <div class="province-card"><div class="province-num">1</div><div class="province-name">Alberta</div></div>
     <div class="province-card"><div class="province-num">1</div><div class="province-name">Colombie-Britannique</div></div>
@@ -1846,7 +1875,7 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
   <div style="position:relative;z-index:2">
     <div class="section-tag center">Rejoindre la famille</div>
     <h2>Vous êtes Balessing ?<br><em>Votre place est ici.</em></h2>
-    <p>Peu importe votre province, votre ville ou votre année d'arrivée — si vous portez Balessing dans votre cœur, cette association est la vôtre. Rejoignez les 48 membres déjà inscrits en complétant le formulaire de recensement.</p>
+    <p>Peu importe votre province, votre ville ou votre année d'arrivée — si vous portez Balessing dans votre cœur, cette association est la vôtre. Rejoignez les 59 membres déjà inscrits en complétant le formulaire de recensement.</p>
     <a href="https://forms.gle/PWkM2maS2GVpZcJQ8" class="btn-gold" target="_blank" rel="noopener" style="font-size:14px;padding:16px 40px">Remplir le formulaire de recensement</a>
   </div>
 </section>
@@ -1857,8 +1886,8 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
       <svg width="44" height="44" viewBox="0 0 200 200"><use href="#emblem-arbc"/></svg>
       <div class="footer-brand">Balessing Canada</div>
     </div>
-    <p class="footer-text">Association des Ressortissants Balessing du Canada — Première organisation représentant notre communauté à l'échelle nationale.</p>
-    <p class="footer-text" style="margin-top:1rem;color:#8B6E2A;font-size:13px">Fondée 2023 · Officialisée 2026 · Québec, Canada</p>
+    <p class="footer-text">Association Balessing du Canada (ABC) — Première organisation représentant notre communauté à l'échelle nationale.</p>
+    <p class="footer-text" style="margin-top:1rem;color:#8B6E2A;font-size:13px">Fondée en 2023 · Constituée au Québec en 2026 · NEQ 1182800053</p>
   </div>
   <div>
     <div class="footer-title">Navigation</div>
@@ -1893,8 +1922,54 @@ footer{background:var(--dark2);border-top:1px solid var(--gold-dim);padding:3rem
   </div>
 </footer>
 <div class="footer-bottom">
-  © 2026 Association des Ressortissants Balessing du Canada · Tous droits réservés
+  © 2026 Association Balessing du Canada (ABC) · Tous droits réservés
 </div>
 
+<script>
+(function () {
+  // Dernier dimanche d'un mois (mois de 0 à 11 ; un débordement passe à l'année suivante)
+  function lastSunday(year, month) {
+    var d = new Date(year, month + 1, 0);
+    d.setDate(d.getDate() - d.getDay());
+    return d;
+  }
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+  // Prochaine rencontre : dernier dimanche du mois, ou du mois suivant s'il est passé
+  var next = lastSunday(today.getFullYear(), today.getMonth());
+  if (next < today) next = lastSunday(today.getFullYear(), today.getMonth() + 1);
+  var label = document.getElementById('next-meeting-date');
+  if (label) {
+    label.textContent = next.toLocaleDateString('fr-CA', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  }
+
+  // Menu ☰ : se referme après un clic sur un lien
+  var menu = document.querySelector('.nav-links');
+  if (menu) {
+    var links = menu.querySelectorAll('a');
+    for (var k = 0; k < links.length; k++) {
+      links[k].addEventListener('click', function () { menu.classList.remove('open'); });
+    }
+  }
+
+  // Rencontres passées : grisées, bouton « Rejoindre » remplacé par « Tenue »
+  var items = document.querySelectorAll('.event-item[data-date]');
+  for (var i = 0; i < items.length; i++) {
+    var p = items[i].getAttribute('data-date').split('-');
+    var date = new Date(+p[0], +p[1] - 1, +p[2]);
+    if (date < today) {
+      items[i].classList.add('is-past');
+      var btn = items[i].querySelector('.event-badge');
+      if (btn) {
+        var span = document.createElement('span');
+        span.className = 'event-badge badge-past';
+        span.textContent = 'Tenue';
+        btn.parentNode.replaceChild(span, btn);
+      }
+    }
+  }
+})();
+</script>
 </body>
 </html>
